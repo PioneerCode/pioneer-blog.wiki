@@ -64,9 +64,6 @@ To build for production.
 npm run build
 ```
 
+### Run
 
-To build for production.
-
-```bash
-npm run build
-```
+That is it! You now should be able to build and launch the project from your IDE of choice. 
