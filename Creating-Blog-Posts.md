@@ -14,7 +14,7 @@ When this icon is clicked, a modal will appear with a `<textarea></textarea>` on
 
 - In the `..\src\Pioneer.Blog\wwwroot\blogs` create a new folder that matches your new Blog Posts url.
 - In that folder create a **article.html** and **excerpt.html** file.
-- Add HTML off your choosing to both of these files. 
+- Add HTML of your choosing to both of these files. 
 - In the admin portal, click the import icon shown above to import the HTML directly from these files. 
 
 > Both of these methods are still in development.  If you find bugs or have suggestions to improve the UX, please be sure to file an [Issue](https://github.com/PioneerCode/pioneer-blog/issues).
